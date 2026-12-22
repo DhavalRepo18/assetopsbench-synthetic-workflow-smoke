@@ -1,0 +1,5 @@
+repository = "DhavalRepo18/assetopsbench-synthetic-workflow-smoke"
+sha = "e0ca6577900fbad91eaa20d44b28effc197427eb"
+task_path = "tasks/synthetic/arithmetic-control"
+proposal = 1
+# Fresh request revision: requires a new approval event.
