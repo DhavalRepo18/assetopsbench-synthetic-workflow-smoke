@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = ["/app/output"]
 [metadata]
 access = "public"
-approval_issue = 1
+approval_issue = 859
 owner = "synthetic-control"
 task_family = "Synthetic validation control"
 asset_classes = ["not-applicable"]
